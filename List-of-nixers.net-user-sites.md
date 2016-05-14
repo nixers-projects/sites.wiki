@@ -32,7 +32,7 @@
 + <http://strangequark.tk>
 + <http://thevypr.com>
 + <http://u2620.net>
-+ <http://venam.1.ai>
++ <http://venam.nixers.net/blog>
 + <http://wildefyr.net>
 + <http://www.brianctomlinson.com>
 + <http://www.dafont.com>
