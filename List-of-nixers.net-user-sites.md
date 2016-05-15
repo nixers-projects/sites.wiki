@@ -8,6 +8,7 @@
 + <http://blog.xero.nu>
 + <http://bugsofberk.net>
 + <http://charliethe.ninja>
++ <http://c0de.in/>
 + <http://code.xero.nu>
 + <http://greduan.com/>
 + <http://elliottpardee.me>
