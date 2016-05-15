@@ -2,6 +2,7 @@
 + <http://andrew.harrison.nu>
 + <http://arcetera.moe>
 + <http://arcetera.party>
++ <http://https://slothkrew.com/>
 + <http://b4dtr1p.tk>
 + <http://blog.neeasade.net>
 + <http://blog.xero.nu>
