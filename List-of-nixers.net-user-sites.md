@@ -9,6 +9,7 @@
 + <http://bugsofberk.net>
 + <http://charliethe.ninja>
 + <http://code.xero.nu>
++ <http://greduan.com/>
 + <http://elliottpardee.me>
 + <http://eyenx.ch>
 + <http://ssh.bio>
