@@ -10,6 +10,7 @@
 + <http://code.xero.nu>
 + <http://elliottpardee.me>
 + <http://eyenx.ch>
++ <http://ssh.bio>
 + <http://fontvir.us>
 + <http://git.b4dtr1p.tk>
 + <http://icetimux.com>
