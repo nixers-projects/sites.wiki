@@ -15,6 +15,7 @@
 + <http://eyenx.ch>
 + <http://ssh.bio>
 + <http://fontvir.us>
++ <http://www.mort.coffee/>
 + <http://git.b4dtr1p.tk>
 + <http://icetimux.com>
 + <http://jona.io>
