@@ -35,6 +35,7 @@
 + <http://s0lll0s.me>
 + <http://stenchforums.net>
 + <http://strangequark.tk>
++ <http://techieagnostic.com>
 + <http://thevypr.com>
 + <http://u2620.net>
 + <http://venam.nixers.net/blog>
