@@ -2,11 +2,9 @@
 + <http://andrew.harrison.nu>
 + <http://arcetera.moe>
 + <http://arcetera.party>
-+ <http://https://slothkrew.com/>
-+ <http://b4dtr1p.tk>
++ <https://slothkrew.com/>
 + <http://blog.neeasade.net>
 + <http://blog.xero.nu>
-+ <http://bugsofberk.net>
 + <http://charliethe.ninja>
 + <http://c0de.in/>
 + <http://code.xero.nu>
@@ -17,13 +15,10 @@
 + <http://ssh.bio>
 + <http://fontvir.us>
 + <http://www.mort.coffee/>
-+ <http://git.b4dtr1p.tk>
 + <http://icetimux.com>
 + <http://jona.io>
 + <http://josm.xyz>
 + <http://kaashif.co.uk>
-+ <http://literallyryan.weebly.com>
-+ <http://neeasa.de>
 + <http://neeasade.net>
 + <http://nullball.nu>
 + <http://ports.brianctomlinson.com>
