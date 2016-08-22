@@ -25,7 +25,6 @@
 + <http://punkweb.co>
 + <http://purestench.blogspot.com>
 + <http://qoob.nu>
-+ <http://quitter.se>
 + <http://redpanduh.com>
 + <http://rocx.rocks>
 + <http://s0lll0s.me>
