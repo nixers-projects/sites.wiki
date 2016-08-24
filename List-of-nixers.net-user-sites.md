@@ -36,7 +36,6 @@
 + <http://venam.nixers.net/blog>
 + <http://wildefyr.net>
 + <http://www.brianctomlinson.com>
-+ <http://www.dafont.com>
 + <http://www.letterheadfonts.com>
 + <http://www.unixcri.me>
 + <http://xcelq.org>
