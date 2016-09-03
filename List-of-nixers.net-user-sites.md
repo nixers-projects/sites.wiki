@@ -18,7 +18,7 @@
 + <http://icetimux.com>
 + <http://jona.io>
 + <http://josm.xyz>
-+ <http://kaashif.co.uk>
++ <https://www.kaashif.co.uk>
 + <http://neeasade.net>
 + <http://nullball.nu>
 + <http://ports.brianctomlinson.com>
