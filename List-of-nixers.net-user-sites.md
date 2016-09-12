@@ -3,7 +3,6 @@
 + <http://arcetera.moe>
 + <http://arcetera.party>
 + <https://slothkrew.com/>
-+ <http://blog.neeasade.net>
 + <http://blog.xero.nu>
 + <http://charliethe.ninja>
 + <http://c0de.in/>
