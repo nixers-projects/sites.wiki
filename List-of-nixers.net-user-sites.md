@@ -9,7 +9,6 @@
 + <http://code.xero.nu>
 + <https://dragons.rocks>
 + <http://greduan.com/>
-+ <http://elliottpardee.me>
 + <http://eyenx.ch>
 + <http://ssh.bio>
 + <http://fontvir.us>
@@ -24,13 +23,11 @@
 + <http://punkweb.co>
 + <http://purestench.blogspot.com>
 + <http://qoob.nu>
-+ <http://redpanduh.com>
 + <http://rocx.rocks>
 + <http://s0lll0s.me>
 + <http://stenchforums.net>
 + <http://strangequark.tk>
 + <http://techieagnostic.com>
-+ <http://thevypr.com>
 + <http://u2620.net>
 + <http://venam.nixers.net/blog>
 + <http://wildefyr.net>
