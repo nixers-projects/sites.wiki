@@ -29,6 +29,7 @@
 + <http://www.brianctomlinson.com>
 + <http://www.letterheadfonts.com>
 + <http://www.unixcri.me>
++ <http://wsaile.x10.mx>
 + <http://xero.nu>
 + <http://zidhuss.tech>
 + <http://hadenodom.info>
