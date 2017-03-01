@@ -22,6 +22,7 @@
 + <http://rocx.rocks>
 + <http://s0lll0s.me>
 + <http://strangequark.tk>
++ <https://tudorr.xyz>
 + <http://techieagnostic.com>
 + <http://u2620.net>
 + <http://venam.nixers.net/blog>
