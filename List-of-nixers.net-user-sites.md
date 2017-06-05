@@ -1,5 +1,5 @@
++ <http://0w.nz>
 + <http://albertocg.com>
-+ <http://andrew.harrison.nu>
 + <http://arcetera.moe>
 + <https://slothkrew.com/>
 + <http://blog.xero.nu>
@@ -16,6 +16,7 @@
 + <https://www.kaashif.co.uk>
 + <http://neeasade.net>
 + <http://nullball.nu>
++ <https://pluvi.us>
 + <http://ports.brianctomlinson.com>
 + <https://punpun.xyz>
 + <http://purestench.blogspot.com>
