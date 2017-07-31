@@ -38,7 +38,6 @@
 + <http://alexkey.es>
 + <https://blog.mrtnrdl.de>
 + <http://zeroispri.me>
-+ <https://sanctum.geek.nz/arabesque/>
 + <https://asyncial.github.io>
 + <http://burkey.co>
 + <http://hadenodom.info>
