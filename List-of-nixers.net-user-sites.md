@@ -22,6 +22,7 @@
 + <http://purestench.blogspot.com>
 + <http://rocx.rocks>
 + <http://s0lll0s.me>
++ <https://smlb.github.io>
 + <http://strangequark.tk>
 + <https://tudorr.xyz>
 + <http://techieagnostic.com>
