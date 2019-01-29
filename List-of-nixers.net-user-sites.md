@@ -25,7 +25,7 @@
 + <http://s0lll0s.me>
 + <https://smlb.github.io>
 + <http://strangequark.tk>
-+ <https://tudorr.xyz>
++ <https://tudorr.ro>
 + <http://techieagnostic.com>
 + <http://u2620.net>
 + <http://venam.nixers.net/blog>
