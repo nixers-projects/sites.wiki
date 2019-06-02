@@ -46,3 +46,4 @@
 + <https://codemuch.tech>
 + <https://tiuxo.com>
 + <https://tty.sh>
++ <https://halfwit.github.io>
