@@ -12,7 +12,7 @@
 + <http://greduan.com/>
 + <http://eyenx.ch>
 + <http://fontvir.us>
-+ <http://www.mort.coffee/>
++ <https://mort.coffee/>
 + <http://icetimux.com>
 + <https://www.kaashif.co.uk>
 + <http://neeasade.net>
