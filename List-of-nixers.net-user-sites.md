@@ -3,6 +3,7 @@
 + <http://arcetera.moe>
 + <https://slothkrew.com/>
 + <http://blog.xero.nu>
++ <https://bouncepaw.github.io>
 + <http://charliethe.ninja>
 + <http://c0de.in/>
 + <http://code.xero.nu>
