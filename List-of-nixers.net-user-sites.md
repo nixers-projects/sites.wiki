@@ -47,6 +47,7 @@
 + <https://codemuch.tech>
 + <https://tiuxo.com>
 + <https://tty.sh>
++ <https://tanami.org>
 + <https://halfwit.github.io>
 + <https://zge.us.to>
 + <https://pyratebeard.net>
