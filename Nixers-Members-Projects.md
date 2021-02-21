@@ -20,7 +20,7 @@ A list of projects made by the members of the nixers community.
 * [phillbush/xprompt](https://github.com/phillbush/xprompt):
   A dmenu rip-off with contextual completion.
 
-## Window Managers
+## X11 Window Managers
 
 * [movq/katriawm](https://www.uninformativ.de/git/katriawm/file/README.html):
   A rather simple X11 window manager.
@@ -30,3 +30,8 @@ A list of projects made by the members of the nixers community.
   A fast floating WM written over the XCB library and derived from mcwm. 
 * [z3bra/glazier](https://z3bra.org/glazier/):
   X windows manipulator.
+
+## Wayland Compositors
+
+* [mcol/wimp](https://github.com/m-col/wimp)
+   WIndow Manipulation Program.
