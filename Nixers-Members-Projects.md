@@ -11,6 +11,8 @@ A list of projects made by the members of the nixers community.
 
 ## X11 Utilities
 
+* [mcol/xoop](https://mcol.xyz/code/xoop/):
+  Loop your X cursor around the screen.
 * [phillbush/xmenu](https://github.com/phillbush/xmenu):
   A x11 menu utility.
 * [phillbush/xnotify](https://github.com/phillbush/xnotify):
