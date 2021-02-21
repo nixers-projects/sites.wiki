@@ -4,6 +4,8 @@ A list of projects made by the members of the nixers community.
 
 ## Command-Line Utilities
 
+* [jkl/dateadder](https://code.rosaelefanten.org/dateadder/index):
+  A tool to add dates to a date
 * [pranomostro/skip](https://github.com/pranomostro/skip):
   Skip text between two strings.
 * [pranomostro/uu](https://github.com/pranomostro/uu):
