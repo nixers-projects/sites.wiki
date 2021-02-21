@@ -38,3 +38,5 @@ A list of projects made by the members of the nixers community.
 
 * [mcol/wimp](https://github.com/m-col/wimp)
    WIndow Manipulation Program.
+* [tudor/cardboard](https://gitlab.com/cardboardwm/cardboard): Cardboard is a unique, scrollable tiling Wayland compositor designed with
+laptops in mind. Based on wlroots.
