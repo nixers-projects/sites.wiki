@@ -10,6 +10,8 @@ A list of projects made by the members of the nixers community.
   Skip text between two strings.
 * [pranomostro/uu](https://github.com/pranomostro/uu):
   Unsorted uniq that does not lock up your pipeline.
+* [opFez/ff](https://github.com/opFez/ff):
+  Single-header [farbfeld](https://tools.suckless.org/farbfeld/) image format library.
 
 ## X11 Utilities
 
