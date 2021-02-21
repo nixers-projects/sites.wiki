@@ -32,7 +32,7 @@ A list of projects made by the members of the nixers community.
   A fast floating WM written over the XCB library and derived from mcwm. 
 * [z3bra/glazier](https://z3bra.org/glazier/):
   X windows manipulator.
-* [tudor/windowchef](https://github.com/tudurom/windowchef)
+* [tudor/windowchef](https://github.com/tudurom/windowchef): A stacking window manager that cooks windows with orders from the Waitron
 
 ## Wayland Compositors
 
