@@ -12,6 +12,7 @@ A list of projects made by the members of the nixers community.
   Unsorted uniq that does not lock up your pipeline.
 * [opFez/ff](https://github.com/opFez/ff):
   Single-header [farbfeld](https://tools.suckless.org/farbfeld/) image format library.
+* [Evolution/bandcamp-dl](https://github.com/iheanyi/bandcamp-dl) Bandcamp Downloader
 
 ## X11 Utilities
 
