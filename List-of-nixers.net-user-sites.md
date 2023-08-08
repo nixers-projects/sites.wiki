@@ -1,6 +1,7 @@
 + <http://0w.nz>
 + <http://albertocg.com>
 + <http://arcetera.moe>
++ <https://aspectsides.site>
 + <https://slothkrew.com/>
 + <http://blog.xero.nu>
 + <https://bouncepaw.github.io>
