@@ -37,7 +37,7 @@
 + <http://www.unixcri.me>
 + <http://wsaile.x10.mx>
 + <http://xero.nu>
-+ <http://zidhuss.tech>
++ <https://zidhuss.tech>
 + <http://hadenodom.info>
 + <http://alexkey.es>
 + <https://blog.mrtnrdl.de>
